@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prendre rendez-vous — Magic Painting Plus | Guyane</title>
+  <meta name="description" content="Réservez votre rendez-vous en ligne chez Magic Painting Plus à Cayenne, Guyane. Peinture, sablage, detailing. Simple et rapide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">MPP</div>
+        <div class="nav-logo-text">Magic Painting Plus<span>Guyane française</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"       class="nav-link">Accueil</a>
+        <a href="services.html"    class="nav-link">Services</a>
+        <a href="rendez-vous.html" class="nav-link active">Rendez-vous</a>
+        <a href="mon-espace.html"  class="nav-link">Mon espace</a>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:0694154710" class="btn-ghost">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 013 .22 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Appeler
+        </a>
+        <a href="mon-espace.html"  class="nav-admin">Mon espace</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html" class="nav-link">Accueil</a>
+    <a href="services.html" class="nav-link">Services</a>
+    <a href="rendez-vous.html" class="nav-link">Rendez-vous</a>
+    <a href="mon-espace.html" class="nav-link">Mon espace</a>
+    <a href="tel:0694154710" class="btn-ghost">Appeler</a>
+  </div>
+
+  <!-- PAGE RENDEZ-VOUS -->
+  <div class="rdv-page">
+    <div class="container-sm">
+
+      <!-- Header -->
+      <div class="rdv-header reveal">
+        <span class="label" style="display:block; margin-bottom:14px;">Réservation en ligne</span>
+        <h1 class="heading-lg">Prenez rendez-vous.</h1>
+        <p style="color:var(--text-muted); margin-top:14px; font-size:0.95rem; line-height:1.7;">
+          Renseignez le service souhaité, choisissez votre créneau et laissez-nous vos coordonnées. Confirmation sous 2h.
+        </p>
+      </div>
+
+      <!-- STEPPER -->
+      <div class="stepper">
+        <div class="step-wrapper">
+          <div class="step active">
+            <div class="step-circle">1</div>
+            <div class="step-label">Service</div>
+          </div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step-wrapper">
+          <div class="step">
+            <div class="step-circle">2</div>
+            <div class="step-label">Date</div>
+          </div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step-wrapper">
+          <div class="step">
+            <div class="step-circle">3</div>
+            <div class="step-label">Coordonnées</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ÉTAPE 1 — CHOIX DU SERVICE -->
+      <div class="step-page">
+        <h2 class="heading-sm" style="margin-bottom:8px;">Quel service souhaitez-vous ?</h2>
+        <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:24px;">Sélectionnez une prestation pour continuer.</p>
+
+        <div class="rdv-services-list">
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Peinture Jantes</div>
+                <div class="rdv-service-sub">Décapage, primaire, laque et vernis</div>
+              </div>
+            </div>
+            <span class="rdv-price">À partir de 80€</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Rénovation Phares</div>
+                <div class="rdv-service-sub">Polissage + traitement anti-UV</div>
+              </div>
+            </div>
+            <span class="rdv-price">À partir de 50€</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Teintage Vitres</div>
+                <div class="rdv-service-sub">Film solaire haute qualité</div>
+              </div>
+            </div>
+            <span class="rdv-price">À partir de 30€</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Polissage / Lustrage</div>
+                <div class="rdv-service-sub">Correction + brillance miroir</div>
+              </div>
+            </div>
+            <span class="rdv-price">À partir de 300€</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Sablage</div>
+                <div class="rdv-service-sub">Jantes, carrosserie, pièces métalliques</div>
+              </div>
+            </div>
+            <span class="rdv-price">À partir de 50€</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Peinture Carrosserie</div>
+                <div class="rdv-service-sub">Retouche ou reprise complète</div>
+              </div>
+            </div>
+            <span class="rdv-price" style="color:var(--text-muted); font-weight:600;">Sur devis</span>
+          </div>
+
+          <div class="rdv-service-item">
+            <div class="rdv-service-item-left">
+              <div class="rdv-service-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="rdv-service-name">Traitement Céramique</div>
+                <div class="rdv-service-sub">Protection 1 à 3 ans</div>
+              </div>
+            </div>
+            <span class="rdv-price" style="color:var(--text-muted); font-weight:600;">Sur devis</span>
+          </div>
+
+        </div>
+
+        <div class="rdv-nav" style="justify-content:flex-end;">
+          <button class="btn-primary btn-lg" data-next>
+            Choisir une date
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ÉTAPE 2 — DATE ET HEURE -->
+      <div class="step-page" style="display:none;">
+        <h2 class="heading-sm" style="margin-bottom:8px;">Choisissez une date et un créneau.</h2>
+        <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:28px;">Jours ouvrables uniquement. Créneaux disponibles en temps réel.</p>
+
+        <!-- Calendrier -->
+        <div class="rdv-calendar">
+          <div class="rdv-calendar-header">
+            <button class="cal-nav-btn" data-dir="prev">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span class="cal-month-title"></span>
+            <button class="cal-nav-btn" data-dir="next">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+          <div class="calendar-grid"></div>
+        </div>
+
+        <!-- Créneaux -->
+        <div style="margin-top:28px;">
+          <p style="font-size:0.8rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-muted); margin-bottom:12px;">Créneaux disponibles</p>
+          <div class="time-slots">
+            <div class="time-slot">08h00</div>
+            <div class="time-slot">09h00</div>
+            <div class="time-slot">10h00</div>
+            <div class="time-slot unavailable">11h00</div>
+            <div class="time-slot">13h00</div>
+            <div class="time-slot">14h00</div>
+            <div class="time-slot unavailable">15h00</div>
+            <div class="time-slot">16h00</div>
+          </div>
+        </div>
+
+        <div class="rdv-nav">
+          <button class="btn-ghost btn-lg" data-prev>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Retour
+          </button>
+          <button class="btn-primary btn-lg" data-next>
+            Mes coordonnées
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ÉTAPE 3 — FORMULAIRE -->
+      <div class="step-page" style="display:none;">
+        <h2 class="heading-sm" style="margin-bottom:8px;">Vos coordonnées.</h2>
+        <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:24px;">Nous vous confirmons votre rendez-vous par SMS ou email sous 2h.</p>
+
+        <!-- Récapitulatif -->
+        <div class="rdv-recap">
+          <div style="font-size:0.7rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-dim); margin-bottom:4px;">Récapitulatif</div>
+          <div class="rdv-recap-row">
+            <span>Service</span>
+            <span id="recap-service">—</span>
+          </div>
+          <div class="rdv-recap-row">
+            <span>Date</span>
+            <span id="recap-date">—</span>
+          </div>
+          <div class="rdv-recap-row">
+            <span>Heure</span>
+            <span id="recap-time">—</span>
+          </div>
+        </div>
+
+        <form class="rdv-form" id="rdvForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Prénom</label>
+              <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required />
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Téléphone</label>
+            <input type="tel" id="phone" name="phone" placeholder="06 XX XX XX XX" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="vehicule">Véhicule (marque, modèle, année)</label>
+            <input type="text" id="vehicule" name="vehicule" placeholder="Ex : Peugeot 308, 2019" />
+          </div>
+          <div class="form-group">
+            <label for="message">Précisions (optionnel)</label>
+            <textarea id="message" name="message" placeholder="Décrivez brièvement l'état de votre véhicule ou vos attentes..."></textarea>
+          </div>
+        </form>
+
+        <div class="rdv-nav">
+          <button class="btn-ghost btn-lg" data-prev>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Retour
+          </button>
+          <button class="btn-primary btn-lg" data-next type="submit" form="rdvForm">
+            Confirmer le rendez-vous
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ÉTAPE 4 — CONFIRMATION -->
+      <div class="step-page" style="display:none;">
+        <div class="rdv-confirm">
+          <div class="confirm-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h2 class="heading-md" style="margin-bottom:12px;">Demande envoyée !</h2>
+          <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.75; max-width:420px; margin:0 auto 32px;">
+            Votre demande de rendez-vous a bien été transmise à notre équipe. Vous recevrez une confirmation sous 2h aux coordonnées indiquées.
+          </p>
+          <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+            <a href="index.html" class="btn-ghost btn-lg">Retour à l'accueil</a>
+            <a href="tel:0694154710" class="btn-primary btn-lg">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 013 .22 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              Nous appeler
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><div class="nav-logo-icon">MPP</div><span style="font-family:var(--font-cond);font-weight:800;font-size:0.95rem;letter-spacing:0.05em;text-transform:uppercase;">Magic Painting Plus</span></div>
+          <p>L'excellence du détail et la puissance de la finition en Guyane. Peinture, sablage, detailing & protection à Cayenne, Rémire-Montjoly et Matoury.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="services.html">Services</a></li><li><a href="rendez-vous.html">Rendez-vous</a></li><li><a href="mon-espace.html">Mon espace</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="sablage.html">Sablage en Guyane</a></li><li><a href="peinture.html">Peinture en Guyane</a></li><li><a href="detailing.html">Detailing en Guyane</a></li><li><a href="detailing.html">Protection céramique</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><div class="footer-contact">
+          <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 013 .22 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:0694154710">06 94 15 47 10</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:magicpaintingplus@gmail.com">magicpaintingplus@gmail.com</a></div>
+          <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Cayenne, Guyane française</span></div>
+        </div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Magic Painting Plus — Tous droits réservés</p>
+        <div class="footer-bottom-links"><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

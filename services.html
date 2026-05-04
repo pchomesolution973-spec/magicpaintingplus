@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nos Services — Magic Painting Plus | Guyane</title>
+  <meta name="description" content="Tous nos services automobile en Guyane : peinture, sablage, detailing, protection céramique. Pour voitures, motos et scooters à Cayenne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">MPP</div>
+        <div class="nav-logo-text">Magic Painting Plus<span>Guyane française</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html"       class="nav-link">Accueil</a>
+        <a href="services.html"    class="nav-link active">Services</a>
+        <a href="rendez-vous.html" class="nav-link">Rendez-vous</a>
+        <a href="mon-espace.html"  class="nav-link">Mon espace</a>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:0694154710" class="btn-ghost">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 013 .22 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Appeler
+        </a>
+        <a href="rendez-vous.html" class="btn-primary">Demander un devis</a>
+        <a href="mon-espace.html"  class="nav-admin">Mon espace</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="nav-mobile" id="mobileMenu">
+    <a href="index.html"       class="nav-link">Accueil</a>
+    <a href="services.html"    class="nav-link">Services</a>
+    <a href="rendez-vous.html" class="nav-link">Rendez-vous</a>
+    <a href="mon-espace.html"  class="nav-link">Mon espace</a>
+    <a href="tel:0694154710"   class="btn-ghost">Appeler</a>
+    <a href="rendez-vous.html" class="btn-primary">Demander un devis</a>
+  </div>
+
+  <!-- HEADER SERVICES -->
+  <div class="services-header">
+    <div class="container">
+      <div class="reveal">
+        <span class="label" style="display:block; margin-bottom:14px;">Catalogue</span>
+        <h1 class="heading-lg">Tous nos services.</h1>
+        <p style="color:var(--text-muted); margin-top:14px; font-size:1rem; max-width:520px; line-height:1.7;">Des prestations professionnelles pour chaque type de véhicule. Sélectionnez votre catégorie pour voir les tarifs adaptés.</p>
+      </div>
+
+      <!-- Onglets véhicules -->
+      <div class="vehicle-tabs reveal" style="transition-delay:0.1s;">
+        <button class="tab-btn active" data-tab="voiture">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v5"/><circle cx="14" cy="17" r="2"/><circle cx="6" cy="17" r="2"/></svg>
+          Voiture
+        </button>
+        <button class="tab-btn" data-tab="moto">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h-5l-3 7h13L15 6zm0 0l3 4"/></svg>
+          Moto
+        </button>
+        <button class="tab-btn" data-tab="scooter">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M7 17V9l5-5h5v8"/></svg>
+          Scooter
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES GRID -->
+  <div class="container">
+
+    <!-- ─── VOITURE ─── -->
+    <div data-content="voiture" class="tab-content">
+      <div class="services-grid stagger">
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Peinture Jantes</span>
+            <span class="card-price">À partir de 80€</span>
+          </div>
+          <p class="card-desc">Remise à neuf complète de vos jantes avec peinture professionnelle. Décapage, primaire, laque et vernis inclus. Finition brillante ou mate.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Rénovation Phares</span>
+            <span class="card-price">À partir de 50€</span>
+          </div>
+          <p class="card-desc">Polissage et traitement anti-UV pour retrouver la transparence d'origine. Amélioration notable de la visibilité nocturne et de l'esthétique.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Teintage Vitres</span>
+            <span class="card-price">À partir de 30€</span>
+          </div>
+          <p class="card-desc">Film solaire haute qualité pour un confort thermique optimal. Réduction de la chaleur, protection UV, confidentialité renforcée.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Polissage / Lustrage</span>
+            <span class="card-price">À partir de 300€</span>
+          </div>
+          <p class="card-desc">Correction des micro-rayures et brillance miroir. Machine à polir professionnelle, résultat showroom. Convient à tous types de peintures.</p>
+          <a href="detailing.html" class="card-link">En savoir plus <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Peinture Carrosserie</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Peinture partielle ou complète avec finition professionnelle en cabine. Toutes teintes disponibles, retouche ou reprise complète.</p>
+          <a href="peinture.html" class="card-link">En savoir plus <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Décontamination</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Nettoyage en profondeur et élimination des contaminants ferrugineux, bitume et dépôts industriels. Peinture saine et préparée pour la suite.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Traitement Céramique</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Protection longue durée avec revêtement céramique haute performance. Hydrophobie extrême, brillance durable jusqu'à 3 ans.</p>
+          <a href="detailing.html" class="card-link">En savoir plus <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Sablage Jantes</span>
+            <span class="card-price">À partir de 50€</span>
+          </div>
+          <p class="card-desc">Décapage complet par sablage de vos jantes. Idéal avant mise en peinture. Élimination totale de la rouille et des anciens revêtements.</p>
+          <a href="sablage.html" class="card-link">En savoir plus <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── MOTO ─── -->
+    <div data-content="moto" class="tab-content" style="display:none;">
+      <div class="services-grid stagger">
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Peinture Carrosserie Moto</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Peinture complète ou partielle de votre moto. Finition brillante ou mate selon vos préférences. Toutes marques, toutes cylindrées.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Polissage Moto</span>
+            <span class="card-price">À partir de 150€</span>
+          </div>
+          <p class="card-desc">Correction et polissage de la carrosserie moto. Brillance miroir et élimination des micro-rayures pour retrouver l'éclat d'origine.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Protection Céramique Moto</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Application de céramique pour protéger votre moto des intempéries et faciliter l'entretien. Brillance durable même sous climat tropical.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Peinture Jantes Moto</span>
+            <span class="card-price">À partir de 60€</span>
+          </div>
+          <p class="card-desc">Remise en peinture complète de vos jantes moto. Décapage, traitement et finition professionnelle pour un résultat impeccable.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── SCOOTER ─── -->
+    <div data-content="scooter" class="tab-content" style="display:none;">
+      <div class="services-grid stagger">
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Peinture Scooter</span>
+            <span class="card-price" style="color:var(--text-muted)">Sur devis</span>
+          </div>
+          <p class="card-desc">Remise en peinture complète ou partielle de votre scooter. Décapage et finition professionnelle. Toutes couleurs disponibles.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Teintage Scooter</span>
+            <span class="card-price">À partir de 20€</span>
+          </div>
+          <p class="card-desc">Protection solaire et teintage des surfaces vitrées de votre scooter. Confort thermique et protection UV améliorés.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+        <div class="service-card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="card-top">
+            <span class="card-name">Polissage Scooter</span>
+            <span class="card-price">À partir de 80€</span>
+          </div>
+          <p class="card-desc">Remise en état de la carrosserie scooter par polissage professionnel. Brillance retrouvée, micro-rayures effacées.</p>
+          <a href="rendez-vous.html" class="card-link">Réserver <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- fin .container -->
+
+  <!-- CTA -->
+  <section class="section-sm" style="background:var(--surface-1); border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="reveal" style="text-align:center;">
+        <p class="label" style="margin-bottom:14px;">Vous avez une question ?</p>
+        <h2 class="heading-md" style="margin-bottom:14px;">Demandez un devis gratuit.</h2>
+        <p style="color:var(--text-muted); margin-bottom:28px; font-size:0.95rem;">Nous étudions chaque demande personnellement. Réponse sous 24h.</p>
+        <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+          <a href="rendez-vous.html" class="btn-primary btn-lg">Demander un devis
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:0694154710" class="btn-ghost btn-lg">06 94 15 47 10</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="nav-logo-icon">MPP</div>
+            <span style="font-family:var(--font-cond);font-weight:800;font-size:0.95rem;letter-spacing:0.05em;text-transform:uppercase;">Magic Painting Plus</span>
+          </div>
+          <p>L'excellence du détail et la puissance de la finition en Guyane. Peinture, sablage, detailing & protection à Cayenne, Rémire-Montjoly et Matoury.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="rendez-vous.html">Rendez-vous</a></li>
+            <li><a href="mon-espace.html">Mon espace</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="sablage.html">Sablage en Guyane</a></li>
+            <li><a href="peinture.html">Peinture en Guyane</a></li>
+            <li><a href="detailing.html">Detailing en Guyane</a></li>
+            <li><a href="detailing.html">Protection céramique</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact">
+            <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.81 19.79 19.79 0 013 .22 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><a href="tel:0694154710">06 94 15 47 10</a></div>
+            <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:magicpaintingplus@gmail.com">magicpaintingplus@gmail.com</a></div>
+            <div class="contact-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Cayenne, Guyane française</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Magic Painting Plus — Tous droits réservés</p>
+        <div class="footer-bottom-links"><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
